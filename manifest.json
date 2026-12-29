@@ -1,0 +1,16 @@
+{
+  "name": "LingoBeat",
+  "short_name": "LingoBeat",
+  "start_url": "/lingobeat/",
+  "scope": "/lingobeat/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/lingobeat/apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
